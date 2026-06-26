@@ -1,0 +1,8 @@
+.next/
+node_modules/
+dist/
+coverage/
+qa-screenshots/
+design-qa.md
+.DS_Store
+*.log
